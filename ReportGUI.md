@@ -1,4 +1,3 @@
-## ReportGUI 
 ReportGUI is a graphical front-end for the BroadbandForum (BBF) Report Tool to generate reports from CWMP XML and USP XML data model files defined by BBF, running under Windows (XP, Vista, 7, 10). 
 
 ### Installation
