@@ -3,7 +3,7 @@ ReportGUI is a graphical front-end for the BroadbandForum (BBF) Report Tool to g
 ### Installation
 The tool comes as a Windows installer ReportGuiSetup.exe, which also includes the BBF Report Tool as a Windows executable. For installation execute the installer and follow the instructions.
 
-The latest version of the Installer is available [here](https://github.com/KWich/cwmp-xml-tools/blob/master/ReportGui/ReportGuiSetup.exe).
+The latest version of the Installer is available [here](https://github.com/KWich/cwmp-xml-tools/blob/master/ReportGui).
 
 
 ### Usage ###
