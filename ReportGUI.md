@@ -1,4 +1,4 @@
-ReportGUI is a graphical front-end for the BroadbandForum (BBF) Report Tool to generate reports from CWMP XML and USP XML data model files defined by [Broadband Forum](https://www.broadband-forum.org/standards-and-software/technical-specifications/tr-069-files-tools), running under Windows (XP, Vista, 7, 10). 
+ReportGUI is a graphical front-end for the BroadbandForum (BBF) Report Tool to generate reports from CWMP XML and USP XML data model files defined by [Broadband Forum](https://www.broadband-forum.org/standards-and-software/technical-specifications/tr-069-files-tools), running under Windows (XP, Vista, 7, 8, 10). 
 
 ### Installation
 The tool comes as a Windows installer ReportGuiSetup.exe, which also includes the BBF Report Tool as a Windows executable. For installation execute the installer and follow the instructions.
@@ -23,9 +23,24 @@ Tool tips provide help for all selectable options, input fields and buttons, hov
 
 To determine if there are upgrades available use the internal function "Help" -> "Check for updates".
 
-* If a new version of the ReportGui is found, the tool offers the option to go to the webpage for download. To install the new version of the ReportGUI download the installer and simply run the Windows installer ReportGuiSetup.exe again.
+* If a new version of the ReportGui is found, the tool offers the option to go to the web page for download. To install the new version of the ReportGUI download the installer and simply run the Windows installer ReportGuiSetup.exe again.
 * If a new version of the report.exe file is found the tool offers the option to download the new version and replace the existing version. A backup of the old version is created and can be reactivated with the option "Help" -> "Restore report.exe from backup"
 
 ### Help ###
 
-For more details refer to the included help options. If errors or problems are detected use the internal feedback function which generates an e-mail with some (edible) debug informations.
+For more details refer to the included help options. If errors or problems are detected use the internal feedback function which generates an e-mail with some (editable) debug information.
+
+### Troubleshooting ###
+
+* If the download of XML files from the BBF site fails, please verify if the "INI" file contains these settings (option "Settings"-"Open INI file in external editor"):
+    [Web]
+    USPXMLRepository=http://usp-data-models.broadband-forum.org/
+    CWMPXMLRepository=https://cwmp-data-models.broadband-forum.org/
+    If these are missing either delete the "INI" file to force the use of the default "INI" or manually add them.
+
+* If no report is generated:
+   * Check if the output directory exists and is writable. To display the current output directory the option "Settings" - "Show current settings" can be used.
+   * Verify if the GUI finds the "report.exe" program. 
+     Call "Help"-"ReportTool" and check if the help information from the "report.exe" is displayed, If this does not display anything, the GUI can't find the report.exe. In this case check if the correct report.exe is referenced with 
+   "Settings"- "Show current settings" (the default one is in the program directory).
+
