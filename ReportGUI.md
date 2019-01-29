@@ -44,3 +44,5 @@ For more details refer to the included help options. If errors or problems are d
      Call "Help"-"ReportTool" and check if the help information from the "report.exe" is displayed, If this does not display anything, the GUI can't find the report.exe. In this case check if the correct report.exe is referenced with 
    "Settings"- "Show current settings" (the default one is in the program directory).
 
+* If the update function does not find anything or reports invalid URLS:
+    Run ReportGUI and open the INI file with "Settings"-"Open INI file in Editor". In the section [WEB] delete all entries, except the two lines which start with USPXMLRepository or CWMPXMLRepository (If these are deleted by accident the tool will prompt after the next start for the global include directories).
